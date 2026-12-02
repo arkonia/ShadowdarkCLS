@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesClass{shadowdark}[2026/12/01 Shadowdark template by PhiMy]
+\ProvidesClass{shadowdark}[2026/12/02 Shadowdark template by PhiMy]
 
 \def\l@ngg{british}
 \DeclareOption{german}{\edef\l@ngg{\l@ngg,ngerman}}
@@ -43,7 +43,7 @@
 
 \setmainfont[%
 	NFSSFamily=Montserrat,
-	Path=\CurrentFilePath/Fonts/Montserrat/static/,
+	Path=\CurrentFilePath/Fonts/,
 	ItalicFont=Montserrat-MediumItalic,
 	BoldFont=Montserrat-Bold,
 	BoldItalicFont=Montserrat-BoldItalic
